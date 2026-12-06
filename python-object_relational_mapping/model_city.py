@@ -1,3 +1,4 @@
+#!/usr/bin/python3
 """Defines the City class."""
 from sqlalchemy import Column, ForeignKey, Integer, String
 from model_state import Base

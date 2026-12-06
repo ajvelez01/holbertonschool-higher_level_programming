@@ -5,3 +5,4 @@ Scripts that connect Python to MySQL using MySQLdb and SQLAlchemy.
 ## Files
 
 - `0-select_states.py`: lists all states from the `hbtn_0e_0_usa` database, sorted by id.
+- `1-filter_states.py`: lists states whose name starts with N from the `hbtn_0e_0_usa` database, sorted by id.

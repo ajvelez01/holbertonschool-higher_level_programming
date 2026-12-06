@@ -8,3 +8,4 @@ Scripts that connect Python to MySQL using MySQLdb and SQLAlchemy.
 - `1-filter_states.py`: lists states whose name starts with N from the `hbtn_0e_0_usa` database, sorted by id.
 - `2-my_filter_states.py`: displays the states whose name matches the argument from the `hbtn_0e_0_usa` database, sorted by id.
 - `3-my_safe_filter_states.py`: displays the states whose name matches the argument, using a parameterized query safe from SQL injection, sorted by id.
+- `4-cities_by_state.py`: lists all cities with their state names from the `hbtn_0e_4_usa` database, sorted by id.

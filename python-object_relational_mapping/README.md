@@ -18,3 +18,4 @@ Scripts that connect Python to MySQL using MySQLdb and SQLAlchemy.
 - `11-model_state_insert.py`: adds the State Louisiana to the `hbtn_0e_6_usa` database and prints its new id.
 - `12-model_state_update_id_2.py`: changes the name of the State with id 2 to New Mexico in the `hbtn_0e_6_usa` database.
 - `13-model_state_delete_a.py`: deletes all State objects whose name contains the letter a from the `hbtn_0e_6_usa` database.
+- `14-model_city_fetch_by_state.py`: prints all City objects from the `hbtn_0e_14_usa` database, sorted by cities.id.

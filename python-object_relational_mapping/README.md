@@ -11,3 +11,4 @@ Scripts that connect Python to MySQL using MySQLdb and SQLAlchemy.
 - `4-cities_by_state.py`: lists all cities with their state names from the `hbtn_0e_4_usa` database, sorted by id.
 - `5-filter_cities.py`: lists all cities of the state given as argument from the `hbtn_0e_4_usa` database, sorted by id.
 - `model_state.py`: defines the State class, mapped to the states table, using SQLAlchemy.
+- `7-model_state_fetch_all.py`: lists all State objects from the `hbtn_0e_6_usa` database using SQLAlchemy, sorted by id.

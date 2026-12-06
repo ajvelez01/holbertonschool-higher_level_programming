@@ -13,3 +13,4 @@ Scripts that connect Python to MySQL using MySQLdb and SQLAlchemy.
 - `model_state.py`: defines the State class, mapped to the states table, using SQLAlchemy.
 - `7-model_state_fetch_all.py`: lists all State objects from the `hbtn_0e_6_usa` database using SQLAlchemy, sorted by id.
 - `8-model_state_fetch_first.py`: prints the first State object from the `hbtn_0e_6_usa` database, or `Nothing` if the table is empty.
+- `9-model_state_filter_a.py`: lists all State objects whose name contains the letter a from the `hbtn_0e_6_usa` database, sorted by id.

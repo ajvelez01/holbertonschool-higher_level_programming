@@ -35,3 +35,7 @@
 ## 8. Square
 
 - `8-square.js`: converts the first argument with `parseInt`, prints "Missing size" when it is `NaN`, and otherwise prints a square of `X` characters with nested `for` loops.
+
+## 9. Add
+
+- `9-add.js`: defines `function add (a, b)` that returns the sum, and prints it with the two arguments converted by `Number`.

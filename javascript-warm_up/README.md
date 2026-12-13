@@ -23,3 +23,7 @@
 ## 5. An Integer
 
 - `5-to_integer.js`: converts the first argument with `parseInt` in base 10 and prints "My number: <n>", or "Not a number" when the result is `NaN`.
+
+## 6. Loop to languages
+
+- `6-multi_languages_loop.js`: stores the three sentences in an array and prints each one with a `for...of` loop and a single `console.log`.

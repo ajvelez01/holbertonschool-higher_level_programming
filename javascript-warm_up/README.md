@@ -31,3 +31,7 @@
 ## 7. I love C
 
 - `7-multi_c.js`: converts the first argument with `parseInt`, prints "Missing number of occurrences" when it is `NaN`, and otherwise prints "C is fun" that many times with a `for` loop.
+
+## 8. Square
+
+- `8-square.js`: converts the first argument with `parseInt`, prints "Missing size" when it is `NaN`, and otherwise prints a square of `X` characters with nested `for` loops.

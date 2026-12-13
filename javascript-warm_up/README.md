@@ -19,3 +19,7 @@
 ## 4. Create a sentence
 
 - `4-concat.js`: prints the first two arguments in the format "<first> is <second>" using a template literal, showing `undefined` for missing arguments.
+
+## 5. An Integer
+
+- `5-to_integer.js`: converts the first argument with `parseInt` in base 10 and prints "My number: <n>", or "Not a number" when the result is `NaN`.

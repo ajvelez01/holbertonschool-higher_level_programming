@@ -15,3 +15,7 @@
 ## 3. Value of my argument
 
 - `3-value_argument.js`: prints the first argument passed to the script with `process.argv[2]`, or "No argument" when there is none.
+
+## 4. Create a sentence
+
+- `4-concat.js`: prints the first two arguments in the format "<first> is <second>" using a template literal, showing `undefined` for missing arguments.

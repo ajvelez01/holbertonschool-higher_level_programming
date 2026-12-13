@@ -27,3 +27,7 @@
 ## 6. Loop to languages
 
 - `6-multi_languages_loop.js`: stores the three sentences in an array and prints each one with a `for...of` loop and a single `console.log`.
+
+## 7. I love C
+
+- `7-multi_c.js`: converts the first argument with `parseInt`, prints "Missing number of occurrences" when it is `NaN`, and otherwise prints "C is fun" that many times with a `for` loop.

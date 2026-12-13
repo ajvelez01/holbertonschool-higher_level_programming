@@ -39,3 +39,7 @@
 ## 9. Add
 
 - `9-add.js`: defines `function add (a, b)` that returns the sum, and prints it with the two arguments converted by `Number`.
+
+## 10. Factorial
+
+- `10-factorial.js`: defines a recursive `factorial` function that returns 1 for `NaN` or values up to 1, and prints the factorial of the first argument converted with `parseInt`.

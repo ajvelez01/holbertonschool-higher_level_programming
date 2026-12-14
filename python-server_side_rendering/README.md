@@ -21,3 +21,8 @@
 - `task_03_files.py`: `/products` route that reads `products.json` or `products.csv` depending on the `source` query parameter, filters by the optional `id`, and shows "Wrong source" or "Product not found" when needed.
 - `products.json` and `products.csv`: the same two products in each format.
 - `templates/product_display.html`: table with Name, Category and Price, or the error message.
+
+## 4. Extending Dynamic Data Display to Include SQLite in Flask
+
+- `task_04_db.py`: `/products` route with a `LOADERS` table for `json`, `csv` and `sql`. The `sql` source reads the `Products` table of `products.db` with `sqlite3`, and database or file errors show "Could not read data source".
+- `products.db`: SQLite database with the `Products` table and the two example products.

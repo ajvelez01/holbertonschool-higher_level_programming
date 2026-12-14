@@ -47,3 +47,7 @@
 ## 11. Second biggest!
 
 - `11-second_biggest.js`: converts the arguments with `Number`, sorts them from biggest to smallest and prints the second one, or 0 when there are fewer than two arguments.
+
+## 12. Object
+
+- `12-object.js`: changes the `value` property of `myObject` from 12 to 89 with dot notation, then prints the object again.

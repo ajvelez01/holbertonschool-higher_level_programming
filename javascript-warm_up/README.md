@@ -43,3 +43,7 @@
 ## 10. Factorial
 
 - `10-factorial.js`: defines a recursive `factorial` function that returns 1 for `NaN` or values up to 1, and prints the factorial of the first argument converted with `parseInt`.
+
+## 11. Second biggest!
+
+- `11-second_biggest.js`: converts the arguments with `Number`, sorts them from biggest to smallest and prints the second one, or 0 when there are fewer than two arguments.

@@ -9,3 +9,8 @@
 
 - `1-script.js`: selects `#red_header` and, on `click`, sets the `header` text color to `#FF0000` with `addEventListener`.
 - `1-main.html`: test page with a `div` whose id is `red_header`.
+
+## 2. Add .red class
+
+- `2-script.js`: selects `#red_header` and, on `click`, adds the `red` class to the `header` with `classList.add`.
+- `2-main.html`: test page with a `.red` style and the same `div` with id `red_header`.

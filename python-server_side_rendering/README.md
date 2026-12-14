@@ -9,3 +9,9 @@
 - `task_01_jinja.py`: Flask app with routes `/`, `/about` and `/contact`, each rendering a template with `render_template`.
 - `templates/header.html` and `templates/footer.html`: shared components with the navigation links (Home, About, Contact) and the copyright footer, included with `{% include %}`.
 - `templates/index.html`, `templates/about.html` and `templates/contact.html`: pages that include the header and footer, with their own `h1` and paragraph.
+
+## 2. Creating a Dynamic Template with Loops and Conditions in Flask
+
+- `task_02_logic.py`: Flask app with the `/items` route, which reads `items.json` with the `json` module and passes the list to `items.html`.
+- `items.json`: data file with the list of items.
+- `templates/items.html`: "Items List" page with a `{% for %}` loop that renders each item in a `ul`, and a `{% if %}` that shows "No items found" when the list is empty.

@@ -19,3 +19,8 @@
 
 - `3-script.js`: on `click` over `#toggle_header`, calls `classList.toggle` for `red` and then for `green`, so the `header` always keeps exactly one of them.
 - `3-main.html`: test page with `.red` and `.green` styles and a `header` that starts with the `green` class.
+
+## 4. List of elements
+
+- `4-script.js`: on `click` over `#add_item`, creates a `li` with the text `Item` using `createElement` and appends it to the `ul.my_list` with `appendChild`.
+- `4-main.html`: test page with the `#add_item` button and a `ul` with class `my_list`.

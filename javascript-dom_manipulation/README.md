@@ -14,3 +14,8 @@
 
 - `2-script.js`: selects `#red_header` and, on `click`, adds the `red` class to the `header` with `classList.add`.
 - `2-main.html`: test page with a `.red` style and the same `div` with id `red_header`.
+
+## 3. Toggle classes
+
+- `3-script.js`: on `click` over `#toggle_header`, calls `classList.toggle` for `red` and then for `green`, so the `header` always keeps exactly one of them.
+- `3-main.html`: test page with `.red` and `.green` styles and a `header` that starts with the `green` class.

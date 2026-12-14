@@ -24,3 +24,8 @@
 
 - `4-script.js`: on `click` over `#add_item`, creates a `li` with the text `Item` using `createElement` and appends it to the `ul.my_list` with `appendChild`.
 - `4-main.html`: test page with the `#add_item` button and a `ul` with class `my_list`.
+
+## 5. Change the text
+
+- `5-script.js`: on `click` over `#update_header`, replaces the text of the `header` with `New Header!!!` using `textContent`.
+- `5-main.html`: test page with the `#update_header` element and a `header`.

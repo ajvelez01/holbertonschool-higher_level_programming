@@ -39,3 +39,8 @@
 
 - `7-script.js`: uses the Fetch API to request the films from the SWAPI, reads the `results` array and adds one `li` per movie with its `title` to `#list_movies`.
 - `7-main.html`: test page with an empty `ul` whose id is `list_movies`.
+
+## 8. Say Hello!
+
+- `8-script.js`: loaded in the `head`, it waits for `DOMContentLoaded`, fetches the translation from the hellosalut API and writes `hello` into `#hello` with `textContent`.
+- `8-main.html`: test page that imports the script in the `head` and has an empty `div` with id `hello`.

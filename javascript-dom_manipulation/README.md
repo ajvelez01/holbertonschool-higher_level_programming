@@ -34,3 +34,8 @@
 
 - `6-script.js`: uses the Fetch API to request character 5 from the SWAPI, parses the JSON with `response.json()` and writes `name` into `#character` with `textContent`.
 - `6-main.html`: test page with an empty `div` whose id is `character`.
+
+## 7. Star Wars movies
+
+- `7-script.js`: uses the Fetch API to request the films from the SWAPI, reads the `results` array and adds one `li` per movie with its `title` to `#list_movies`.
+- `7-main.html`: test page with an empty `ul` whose id is `list_movies`.

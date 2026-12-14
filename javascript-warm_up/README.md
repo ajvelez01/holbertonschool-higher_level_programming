@@ -51,3 +51,7 @@
 ## 12. Object
 
 - `12-object.js`: changes the `value` property of `myObject` from 12 to 89 with dot notation, then prints the object again.
+
+## 13. Add file
+
+- `13-add.js`: exports `add(a, b)` through `exports.add`, which returns the sum of its two arguments.

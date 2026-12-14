@@ -29,3 +29,8 @@
 
 - `5-script.js`: on `click` over `#update_header`, replaces the text of the `header` with `New Header!!!` using `textContent`.
 - `5-main.html`: test page with the `#update_header` element and a `header`.
+
+## 6. Star Wars character
+
+- `6-script.js`: uses the Fetch API to request character 5 from the SWAPI, parses the JSON with `response.json()` and writes `name` into `#character` with `textContent`.
+- `6-main.html`: test page with an empty `div` whose id is `character`.
